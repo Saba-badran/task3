@@ -1,0 +1,15 @@
+fruit_prices = {
+    "watermelon": 1.5,
+    "grape": 0.9,
+    "mango": 3.3,
+    "orange": 2.0,
+    "banana": 1.8,
+    "apple": 4.0
+}
+
+fruit = input("Enter the name of the fruit: ").lower()
+
+if fruit in fruit_prices:
+    print(f"The price of {fruit} is {fruit_prices[fruit]}$")
+else:
+    print("Sorry, this fruit is not available.")
